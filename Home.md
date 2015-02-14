@@ -5,7 +5,12 @@ Which idea are we going with? When we figure that out, we can include a 1-paragr
 * Historical Manuals on Making Everyday Things (based on the research of a professor Bingyan works with), and
 * Tetris-Like Game with Dice built with HTML5/JSS
 
-### Resources
+### 3 Available Times to Meet
+* Wed 3/18 before 2:00pm
+* Thu 3/19 before 2:40pm
+* Fri 3/20 before 4:00pm
+
+### References
 * https://github.com/ColumbiaJS/js-course/wiki/Resources
 * https://github.com/ColumbiaJS/js-course/wiki/Final-Project#teams
 
