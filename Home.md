@@ -7,9 +7,6 @@ Which idea are we going with? When we figure that out, we can include a 1-paragr
 **Solution:** We are going to build an interactive data visualization of activities of a GitHub user/repo.  
 **Tools/Libraries we use** d3.js([http://d3js.org/](http://d3js.org/)), GitHub APIs, etc
 
-* Historical Manuals on Making Everyday Things (based on the research of a professor Bingyan works with), and
-* Tetris-Like Game with Dice built with HTML5/JSS
-
 ### 3 Available Times to Meet
 * Wed 3/18 before 2:00pm
 * Thu 3/19 before 2:40pm
