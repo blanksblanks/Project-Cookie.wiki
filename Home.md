@@ -17,10 +17,10 @@ Which idea are we going with? When we figure that out, we can include a 1-paragr
 * https://github.com/ColumbiaJS/js-course/wiki/Final-Project#teams
 
 ## MVP Milestones
-[Week1] Understand d3 and Github API and create a WIKI page for the Github API. 
-[Week2] Make the static mockups for the visualization graphs.
-[Week3] Set up the mechanism to request data and information from Github.
-[Week4] Make the visualization live.
+[Week1] Understand d3 and Github API and create a WIKI page for the Github API.   
+[Week2] Make the static mockups for the visualization graphs.  
+[Week3] Set up the mechanism to request data and information from Github.  
+[Week4] Make the visualization live.  
 
 ### Week 1 (2/15 - 2/21/2015)
 * INITIAL PROJECT OUTLINE DUE SUN 2/15 @ 11:59PM
