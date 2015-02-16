@@ -8,19 +8,19 @@ Which idea are we going with? When we figure that out, we can include a 1-paragr
 **Tools/Libraries we use** d3.js([http://d3js.org/](http://d3js.org/)), GitHub APIs, etc
 
 ### 3 Available Times to Meet
-* Wed 3/18 before 2:00pm
-* Thu 3/19 before 2:40pm
-* Fri 3/20 before 4:00pm
+1. 10am - 11am, Wednesday 2/18/15 
+2. 11am - 12pm, Wednesday 2/18/215
+3. 12pm - 1pm, Wednesday 2/18/15
 
 ### References
 * https://github.com/ColumbiaJS/js-course/wiki/Resources
 * https://github.com/ColumbiaJS/js-course/wiki/Final-Project#teams
 
 ## MVP Milestones
-1. A milestone representing a stage in the life of the project where you have some essential piece of functionality working and ready to be demoed
-  * Broken down into the features we hope to implement
-2. Next milestone
-3. Final milestone
+[Week1] Understand d3 and Github API and create a WIKI page for the Github API. 
+[Week2] Make the static mockups for the visualization graphs.
+[Week3] Set up the mechanism to request data and information from Github.
+[Week4] Make the visualization live.
 
 ### Week 1 (2/15 - 2/21/2015)
 * INITIAL PROJECT OUTLINE DUE SUN 2/15 @ 11:59PM
