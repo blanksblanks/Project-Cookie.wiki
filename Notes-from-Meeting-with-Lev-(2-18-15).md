@@ -6,7 +6,7 @@
 4. first create a form with one single input (username of the github)
 5. have someone in the team to work on d3 (nvd3)
 
-###Useful Resrouces
+###Useful Resources
 ####d3
 1. http://ngmodules.org/modules/ng-nvd3
 2. http://wealthbar.github.io/angular-d3/
