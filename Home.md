@@ -22,13 +22,8 @@
 
 ### Week 1 (2/15 - 2/21/2015)
 * INITIAL PROJECT OUTLINE DUE SUN 2/15 @ 11:59PM
-* Bullet
-  * Bullet
-  * Points
-* Bullet
-* Train
 
-### Week 2 (2/22 - 2/28/2015) - _finishing a basic build_
+## Week 2 (2/22 - 2/28/2015) - _finishing a basic build_
 * FIRST MILESTONE DUE SUN 2/22 @ 11:59PM
 
 ### Sat (2/28/2015) - _let's think of this as a mini-hackathon!_
