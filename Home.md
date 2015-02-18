@@ -18,18 +18,18 @@
 [Week3] Set up the mechanism to request data and information from Github.  
 [Week4] Make the visualization live.  
 
-### Week 1 (2/15 - 2/21/2015)
+Week 1 (2/15 - 2/21/2015)
 - [x] INITIAL PROJECT OUTLINE DUE SUN 2/15 @ 11:59PM
 
-## Week 2 (2/22 - 2/28/2015) - _finishing a basic build_
+Week 2 (2/22 - 2/28/2015) - _finishing a basic build_
 - [ ] FIRST MILESTONE DUE SUN 2/22 @ 11:59PM
 
-### Sat (2/28/2015) - _let's think of this as a mini-hackathon!_
+Sat (2/28/2015) - _let's think of this as a mini-hackathon!_
 - [x] All day intensive workshop for team projects
 
-### Week 3 (3/1 - 3/7/2015) - _finishing all core functionality_
+Week 3 (3/1 - 3/7/2015) - _finishing all core functionality_
 - [x] SECOND MILESTONE DUE SUN 3/1 @ 11:59PM
 
-### Week 4 (3/8 - 3/11/2015) - _finishing the polish_
+Week 4 (3/8 - 3/11/2015) - _finishing the polish_
 - [x] FINAL PROJECT DUE SUN 3/8 @ 11:59PM
 - [x]LAST CLASS (DEMOS) ON WED 3/11 @ 2:10PM
