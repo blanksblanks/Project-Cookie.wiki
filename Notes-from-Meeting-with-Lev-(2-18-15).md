@@ -1,5 +1,4 @@
-###Notes
-####2/18/15
+##Notes (2/18/15)
 Lev's Suggestion:
 1. get angular app setup and connect to github.
 2. try to get data and create some charts
