@@ -1,6 +1,6 @@
 This page is intended to include all relevant information about our source data, ie GitHub data and the GitHub API.
 
-As far as I know, GitHub data is composed (very roughly) of:
+GitHub data is composed (very roughly) of:
 - User info: username, email, payment info, etc; repo list; org list; following/followers
 - Repository info: 
  - Code, ie actual files
