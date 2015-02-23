@@ -14,6 +14,8 @@ Libraries we're interested in using are
 - [morris.js](http://morrisjs.github.io/morris.js/)
 - [angular-nvd3](https://github.com/krispo/angular-nvd3), an AngularJS directive for NVD3 reusable charting library (based on D3)
 
+Examples:
+
 - Example plots that we might want to emulate are [here](http://rcharts.io/gallery) and [here](https://github.com/mbostock/d3/wiki/Gallery)
 - **Editable examples of nvd3 are [here](http://nvd3.org/livecode/)**
 
