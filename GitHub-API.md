@@ -40,6 +40,16 @@
 ###The GitHub API provides a convenient way to access all of this data. It is documented [here](https://developer.github.com/v3/), and is fairly straightforward. 
 
 ---
+## Authentication
+
+- GitHub API on [authentication](https://developer.github.com/v3/#authentication) and more information on [oauth2](https://developer.github.com/v3/oauth/)
+- [Satellizer](https://github.com/sahat/satellizer), token-based authentication module for AngularJS with built-in support for Google, Facebook, LinkedIn, Twitter, Yahoo, Windows Live authentication providers, as well as Email and Password sign-in. 
+- [ngtoken-auth](https://github.com/lynndylanhurley/ng-token-auth), which inspired Satellizer and has Github authentication in its [demo](http://ng-token-auth-demo.herokuapp.com/)
+
+![oath2 flow diagram](https://github.com/lynndylanhurley/ng-token-auth/raw/master/test/app/images/flow/omniauth-flow.jpg)
+
+
+---
 
 ##Rate Limiting
 
