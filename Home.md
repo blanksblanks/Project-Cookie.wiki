@@ -23,9 +23,7 @@ Week 1 (2/15 - 2/21/2015)
 
 Week 2 (2/22 - 2/28/2015) - _finishing a basic build_
 - [x] FIRST MILESTONE DUE SUN 2/22 @ 11:59PM
-
-Sat (2/28/2015) - _let's think of this as a mini-hackathon!_
-- [ ] All day intensive workshop for team projects
+- [ ] All day intensive workshop for team projects on Sat 2/28 
 
 Week 3 (3/1 - 3/7/2015) - _finishing all core functionality_
 - [ ] SECOND MILESTONE DUE SUN 3/1 @ 11:59PM
