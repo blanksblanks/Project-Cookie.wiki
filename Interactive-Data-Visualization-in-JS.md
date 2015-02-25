@@ -18,6 +18,7 @@ Examples:
 
 - Example plots that we might want to emulate are [here](http://rcharts.io/gallery) and [here](https://github.com/mbostock/d3/wiki/Gallery)
 - **Editable examples of nvd3 are [here](http://nvd3.org/livecode/)**
+- [Super useful example](http://briantford.com/blog/angular-d3) of D3 visualization with AngularJS to analyze commit data for a given project
 
 ![nvd3](http://cl.ly/image/2G3u3K302O2B/Image%202015-02-23%20at%2010.19.16%20AM.png)
 ![editible examples](http://cl.ly/image/0o0k2F472T1L/Image%202015-02-23%20at%2010.36.28%20AM.png)
