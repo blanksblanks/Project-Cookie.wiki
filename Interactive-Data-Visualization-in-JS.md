@@ -12,7 +12,7 @@ Libraries we're interested in using are
 - inspired by Mike Bostock's [Towards Reusable Charts](http://bost.ocks.org/mike/chart/)
 - **Editable examples of nvd3 are [here](http://nvd3.org/livecode/)**
 ![nvd3](http://cl.ly/image/2G3u3K302O2B/Image%202015-02-23%20at%2010.19.16%20AM.png)
-![editible examples](http://cl.ly/image/0o0k2F472T1L/Image%202015-02-23%20at%2010.36.28%20AM.png)
+![editable examples](http://cl.ly/image/0o0k2F472T1L/Image%202015-02-23%20at%2010.36.28%20AM.png)
 
 ##[angular-nvd3](https://github.com/krispo/angular-nvd3)
 - an AngularJS directive for NVD3 reusable charting library (based on D3)
