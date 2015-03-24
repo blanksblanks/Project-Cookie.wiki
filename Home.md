@@ -30,4 +30,4 @@ Week 3 (3/1 - 3/7/2015) - _finishing all core functionality_
 
 Week 4 (3/8 - 3/11/2015) - _finishing the polish_
 - [X] FINAL PROJECT DUE SUN 3/8 @ 11:59PM
-- [?] LAST CLASS (DEMOS) ON WED 3/11 @ 2:10PM
+- [ ] LAST CLASS (DEMOS) ON WED 3/11 @ 2:10PM
