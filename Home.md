@@ -1,5 +1,5 @@
 #### GitHub Commit Data Visualizer (probably using D3)   
-**Problem:** GitHub has become the social network for all developers. It changes the way how we collaborate and share things. As a user who wants to better understand his/her git activities, however, there is very few good existing tools to use. GitHub does offer graph service, but it only tracks activities of a particular repository and only static data with limited options.  
+**Problem:** GitHub has become the social network for all developers. It changes the way how we collaborate and share things. As a user who wants to better understand his/her git activities, however, there are very few good existing tools to use. GitHub does offer graph service, but it only tracks activities of a particular repository and only static data with limited options.  
 **Solution:** We are going to build an interactive data visualization of activities of a GitHub user/repo.  
 **Tools/Libraries we use** d3.js([http://d3js.org/](http://d3js.org/)), GitHub APIs, etc
 
@@ -23,11 +23,11 @@ Week 1 (2/15 - 2/21/2015)
 
 Week 2 (2/22 - 2/28/2015) - _finishing a basic build_
 - [x] FIRST MILESTONE DUE SUN 2/22 @ 11:59PM
-- [ ] All day intensive workshop for team projects on Sat 2/28 
+- [X] All day intensive workshop for team projects on Sat 2/28 
 
 Week 3 (3/1 - 3/7/2015) - _finishing all core functionality_
-- [ ] SECOND MILESTONE DUE SUN 3/1 @ 11:59PM
+- [X] SECOND MILESTONE DUE SUN 3/1 @ 11:59PM
 
 Week 4 (3/8 - 3/11/2015) - _finishing the polish_
-- [ ] FINAL PROJECT DUE SUN 3/8 @ 11:59PM
-- [ ] LAST CLASS (DEMOS) ON WED 3/11 @ 2:10PM
+- [X] FINAL PROJECT DUE SUN 3/8 @ 11:59PM
+- [?] LAST CLASS (DEMOS) ON WED 3/11 @ 2:10PM
