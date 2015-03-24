@@ -1,7 +1,7 @@
 #### GitHub Commit Data Visualizer (probably using D3)   
 **Problem:** GitHub has become the social network for all developers. It changes the way how we collaborate and share things. As a user who wants to better understand his/her git activities, however, there are very few good existing tools to use. GitHub does offer graph service, but it only tracks activities of a particular repository and only static data with limited options.  
 **Solution:** We are going to build an interactive data visualization of activities of a GitHub user/repo.  
-**Tools/Libraries we use** d3.js([http://d3js.org/](http://d3js.org/)), GitHub APIs, etc
+**Tools/Libraries:** d3.js([http://d3js.org/](http://d3js.org/)), GitHub API, Angular, Mongoose, Express, Node
 
 ### 3 Available Times to Meet
 1. 10am - 11am, Wednesday 2/18/15 
